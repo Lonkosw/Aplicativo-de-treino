@@ -53,3 +53,9 @@ example
 .claude/skills/**/.work/
 .claude/skills/**/*.snaps/
 __pycache__/
+animacoes/zach-gramps-heli/node_modules
+animacoes/zach-gramps-heli/stills*/
+animacoes/zach-gramps-heli/silent.mp4
+animacoes/zach-gramps-heli/render.log
+animacoes/zach-gramps-heli/audio/line_*.wav
+animacoes/zach-gramps-heli/audio/vo_kokoro.wav
